@@ -103,6 +103,8 @@
 ### Governador
 **Primeiro turno**
 - Romeu Zema (NOVO) — 1.343 votos
+- Alexandre Kalil (PSD) - 606 votos
+- Carlos Viana (PL) - 115 Votos
 
 ### Presidente
 **Primeiro turno**
