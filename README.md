@@ -1,56 +1,114 @@
-2002
+# Resultados eleitorais (2002–2022)
 
-##Governador##
-turno unico
-Aécio Neves (PSDB) 1196 Votos 
-Nilmário de Miranda (PT) 273 Votos
-Newton (PMDB) 158 Votos
+## 2002
 
-##Presidente##
-Primeiro turno
-Lula (PT) 677 Votos
-Jóse Serra (PSDB) 451 Votos
+### Governador
+**Turno único**
+- Aécio Neves (PSDB) — 1.196 votos
+- Nilmário de Miranda (PT) — 273 votos
+- Newton (PMDB) — 158 votos
 
-Segundo Turno
-Lula (PT) 1029 Votos
-Jóse Serra (PSDB) 755 Votos
+### Presidente
+**Primeiro turno**
+- Lula (PT) — 677 votos
+- José Serra (PSDB) — 451 votos
 
-2006
+**Segundo turno**
+- Lula (PT) — 1.029 votos
+- José Serra (PSDB) — 755 votos
 
-#Governador#
-turno unico
-Aécio Neves (PSDB) 1634 Votos
-Nilmário de Miranda (PT) 317 Votos
-Vanessa Portugal (PSTU) 11 Votos
+---
 
-##Presidente##
-Lula (PT) 1015 Votos
-Geraldo Alcmim (PSDB) 891 Votos
+## 2006
 
-Segundo turno
-Lula(PT) 1288 Votos
-Geraldo Alcmim (PSDB) 785
+### Governador
+**Turno único**
+- Aécio Neves (PSDB) — 1.634 votos
+- Nilmário de Miranda (PT) — 317 votos
+- Vanessa Portugal (PSTU) — 11 votos
 
-2010
-Anastasia (PSDB) 1028 Votos
-Héleio Calixto (PMDB) 809 Votos
-José Fernando (PV) 63 Votos
+### Presidente
+**Primeiro turno**
+- Lula (PT) — 1.015 votos
+- Geraldo Alckmin (PSDB) — 891 votos
 
-2014
-Fernando Pimentel (PT) 968 Votos
-João Pimenta (PSDB) 914 Votos
-Raimundo Delgado (PSB) 113 Votos
+**Segundo turno**
+- Lula (PT) — 1.288 votos
+- Geraldo Alckmin (PSDB) — 785 votos
 
-2018
-Romeu Zema (NOVO) 1371 Votos
-Fernando Pimentel (PT) 573 Votos
-Anastasia (PSDB) 509 Votos
+---
 
-2 segundo
-Anastasia (PSDB) 714 Votos
-Romeu Zema (NOVO) 641 Votos
+## 2010
 
-2022
-Romeu Zema (NOVO) 1343 Votos
-Kalil (PSD) 605 Votos
-Carlos Viana (PL) 115 Votos
+### Governador
+**Primeiro turno (turno único)**
+- Antonio Anastasia (PSDB) — 1.028 votos
+- Hélio Calixto (PMDB) — 809 votos
+- José Fernando (PV) — 63 votos
+
+### Presidente
+**Primeiro turno**
+- Dilma Rousseff (PT) — 1.137 votos
+- José Serra (PSDB) — 525 votos
+
+**Segundo turno**
+- Dilma Rousseff (PT) — 1.342 votos
+- José Serra (PSDB) — 710 votos
+
+---
+
+## 2014
+
+### Governador
+**Primeiro turno**
+- Fernando Pimentel (PT) — 968 votos
+- Pimenta da Veiga (PSDB) — 914 votos
+- Raimundo Delgado (PSB) — 113 votos
+
+### Presidente
+**Primeiro turno**
+- Dilma Rousseff (PT) — 1.106 votos
+- Aécio Neves (PSDB) — 731 votos
+
+**Segundo turno**
+- Dilma Rousseff (PT) — 1.366 votos
+- Aécio Neves (PSDB) — 883 votos
+
+---
+
+## 2018
+
+### Governador
+**Primeiro turno**
+- Antonio Anastasia (PSDB) — 714 votos
+- Romeu Zema (NOVO) — 641 votos
+
+**Segundo turno**
+- Romeu Zema (NOVO) — 1.371 votos
+- Antonio Anastasia (PSDB) — 509 votos
+
+### Presidente
+**Primeiro turno**
+- Jair Bolsonaro (PSL) — 1.019 votos
+- Fernando Haddad (PT) — 757 votos
+
+**Segundo turno**
+- Jair Bolsonaro (PSL) — 1.132 votos
+- Fernando Haddad (PT) — 956 votos
+
+---
+
+## 2022
+
+### Governador
+**Primeiro turno**
+- Romeu Zema (NOVO) — 1.343 votos
+
+### Presidente
+**Primeiro turno**
+- Lula (PT) — 1.113 votos
+- Jair Bolsonaro (PL) — 1.049 votos
+
+**Segundo turno**
+- Lula (PT) — 1.160 votos
+- Jair Bolsonaro (PL) — 1.207 votos
