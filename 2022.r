@@ -21,3 +21,29 @@ governador <- dados_2022 %>%
     )
 
 View(governador)
+
+senador_2022 <- dados_2022 %>%
+    filter(NM_MUNICIPIO == "MARIPÁ DE MINAS",
+    DS_CARGO == "Senador",
+    ) %>% select(
+        ANO_ELEICAO,
+        NM_CANDIDATO,
+        SG_PARTIDO,
+        QT_VOTOS_NOMINAIS,
+        DS_SIT_TOT_TURNO
+    )
+View(senador_2022)
+
+
+deputados_2022 <- dados_2022 %>%
+    filter(NM_MUNICIPIO == "MARIPÁ DE MINAS",
+    DS_CARGO == "Deputado Federal",
+    ) %>% select(
+        ANO_ELEICAO,
+        NM_CANDIDATO,
+        SG_PARTIDO,
+        QT_VOTOS_NOMINAIS,
+        DS_SIT_TOT_TURNO
+    )%>%
+    arrange(desc(QT_VOTOS_NOMINAIS))
+View(deputados_2022)

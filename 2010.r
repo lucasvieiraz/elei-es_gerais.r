@@ -21,3 +21,29 @@ governador <- dados_2010 %>%
     )
 
 View(governador)
+
+senador_2010 <- dados_2010 %>%
+    filter(NM_MUNICIPIO == "MARIPÁ DE MINAS",
+    DS_CARGO == "Senador",
+    ) %>% select(
+        ANO_ELEICAO,
+        NM_CANDIDATO,
+        SG_PARTIDO,
+        QT_VOTOS_NOMINAIS,
+        DS_SIT_TOT_TURNO
+    )
+View(senador_2010)
+
+
+deputados_2010 <- dados_2010 %>%
+    filter(NM_MUNICIPIO == "MARIPÁ DE MINAS",
+    DS_CARGO == "Deputado Federal",
+    ) %>% select(
+        ANO_ELEICAO,
+        NM_CANDIDATO,
+        SG_PARTIDO,
+        QT_VOTOS_NOMINAIS,
+        DS_SIT_TOT_TURNO
+    ) %>%
+    arrange(desc(QT_VOTOS_NOMINAIS))
+View(deputados_2010)
